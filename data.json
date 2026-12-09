@@ -9,10 +9,10 @@
     "sessions": [
       {
         "start": "20261030",
-        "end": null,
+        "end": "20261209",
         "notes": null,
-        "rating": null,
-        "progress": null
+        "rating": 9,
+        "progress": 100
       }
     ]
   },
