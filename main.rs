@@ -274,3 +274,18 @@ fn main() {
     });
     run(subcommand);
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parse_date_accepts_yyyymmdd() {
+        assert_eq!(parse_date("20261223"), Ok("20261223".to_string()));
+    }
+
+    #[test]
+    fn parse_date_rejects_dashes() {
+        assert_eq!(parse_date("2026-12-23"), Err("invalid date (expected YYYYMMDD)"));
+    }
+}
