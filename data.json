@@ -5663,5 +5663,21 @@
         "progress": 100
       }
     ]
+  },
+  {
+    "isbn": "9781583332917",
+    "title": "How Language Works",
+    "authors": [
+      "David Crystal"
+    ],
+    "sessions": [
+      {
+        "start": "20261201",
+        "end": null,
+        "notes": null,
+        "rating": null,
+        "progress": null
+      }
+    ]
   }
 ]
