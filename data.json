@@ -5679,5 +5679,21 @@
         "progress": null
       }
     ]
+  },
+  {
+    "isbn": "9788535944716",
+    "title": "Aos Pés Da Letra",
+    "authors": [
+      "Gregorio Duvivier"
+    ],
+    "sessions": [
+      {
+        "start": "20261201",
+        "end": null,
+        "notes": null,
+        "rating": null,
+        "progress": null
+      }
+    ]
   }
 ]
